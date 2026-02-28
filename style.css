@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.container{
+    width: 100vw;
+    height: 100vh;
+    background-image: url(img/background.jpg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.main{
+    width: 45vw;
+    height: 70vh;
+    padding: 4rem;
+    background-color: rgba(255, 255, 255, 0.184);
+    border-radius: 35px;
+}
+.main h1{
+    text-align: center;
+    color: #FFFFFF;
+}
+form{
+    margin: 3rem 0 2rem 0;
+}
+form button , select ,input{
+    width: 100%;
+    border: none;
+    border-radius: 1rem;
+    outline: none;
+}
+form input{
+    font-size: 1.5rem;
+    height: 3rem;
+    padding-left: .75rem;
+    background-color: rgba(250, 247, 247, 0.357);
+    text-decoration: #FFFFFF;
+}
+.amount p{
+    font-size: 2rem;
+    font-weight: 700;
+    color: #FFFFFF;
+    margin-bottom: 1rem;
+}
+form input::placeholder{
+    color: #FFFFFF;
+}
+.dropdown{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2rem;
+}
+.dropdown p{
+    color: #FFFFFF;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+.selext_container img{
+    height: 100%;
+    width: 6rem;
+}
+.selext_container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 12rem;
+    padding: .30rem;
+    gap: 1rem;
+    height: 5rem;
+    border: 1px solid  rgba(211, 211, 211, 0.566);
+}
+.fromCurrency {
+    color: #FFFFFF;
+    background-color: rgba(255, 255, 255, 0.256);
+    font-size: 1.25rem;
+    padding: .25rem;
+
+}
+.fromCurrency option{
+    background-color: rgba(0, 0, 0, 0.413);
+    color: #FFFFFF;
+    font-size: 1rem;
+}
+.msg{
+    margin: 2rem 0 2rem 0;
+    color: #FFFFFF;
+    font-size: 1.5rem;
+}
+form button{
+    background-color: rgba(249, 248, 248, 0.355);
+    color: #FFFFFF;
+    font-size: 1.5rem;
+    padding: .5rem;
+    cursor: pointer;
+}
+form button:hover{
+    background-color: rgb(238, 4, 4);
+}
